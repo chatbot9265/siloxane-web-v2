@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Management | Siloxane Industries</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* ===== PAGE STYLE ===== */
+body{
+  font-family: Inter, sans-serif;
+  margin:0;
+  background:#f9fafb;
+}
+
+/* ===== SECTION ===== */
+.management{
+  padding:80px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.mgmt-title{
+  text-align:center;
+  font-size:2.5rem;
+  font-weight:800;
+  margin-bottom:80px;
+}
+
+/* ===== ROW LAYOUT ===== */
+.mgmt-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:60px;
+  margin-bottom:90px; /* SPACE FOR FUTURE */
+}
+
+/* Alternate direction */
+.mgmt-row.reverse{
+  flex-direction:row-reverse;
+}
+
+/* ===== IMAGE ===== */
+.mgmt-img img{
+  width:220px;
+  height:220px;
+  border-radius:50%;
+  object-fit:cover;
+  border:6px solid #2563eb;
+  box-shadow:0 10px 25px rgba(0,0,0,0.15);
+  transition:0.3s;
+}
+
+.mgmt-img img:hover{
+  transform:scale(1.05);
+}
+
+/* ===== INFO ===== */
+.mgmt-info{
+  max-width:520px;
+}
+
+.mgmt-info h3{
+  font-size:1.6rem;
+  margin-bottom:12px;
+}
+
+.mgmt-info p{
+  color:#555;
+  line-height:1.6;
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:768px){
+
+  .mgmt-row,
+  .mgmt-row.reverse{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .mgmt-img img{
+    width:180px;
+    height:180px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="management">
+
+<h2 class="mgmt-title">Our Management</h2>
+
+<!-- ===== DEPARTMENT 1 ===== -->
+<div class="mgmt-row">
+  <div class="mgmt-img">
+    <img src="image/marketing.jpg" alt="">
+  </div>
+
+  <div class="mgmt-info">
+    <h3>Marketing Department</h3>
+    <p><strong>Head:</strong> Mr. Name</p>
+    <p>Handles client relations, branding, and market expansion.</p>
+  </div>
+</div>
+
+<!-- ===== DEPARTMENT 2 ===== -->
+<div class="mgmt-row reverse">
+  <div class="mgmt-img">
+    <img src="image/sales.jpg" alt="">
+  </div>
+
+  <div class="mgmt-info">
+    <h3>Sales Department</h3>
+    <p><strong>Head:</strong> Mr. Name</p>
+    <p>Responsible for revenue growth and customer acquisition.</p>
+  </div>
+</div>
+
+<!-- ===== DEPARTMENT 3 ===== -->
+<div class="mgmt-row">
+  <div class="mgmt-img">
+    <img src="image/production.jpg" alt="">
+  </div>
+
+  <div class="mgmt-info">
+    <h3>Production Department</h3>
+    <p><strong>Head:</strong> Mr. Name</p>
+    <p>Oversees manufacturing quality and output.</p>
+  </div>
+</div>
+
+<!-- ===== COPY FROM HERE TO ADD MORE ===== -->
+
+<!--
+<div class="mgmt-row reverse">
+  <div class="mgmt-img">
+    <img src="image/new.jpg" alt="">
+  </div>
+
+  <div class="mgmt-info">
+    <h3>New Department</h3>
+    <p><strong>Head:</strong> Mr. Name</p>
+    <p>Description here.</p>
+  </div>
+</div>
+-->
+
+</section>
+
+</body>
+</html>

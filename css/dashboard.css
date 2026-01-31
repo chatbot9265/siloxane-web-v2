@@ -1,0 +1,101 @@
+.dashboard {
+  padding-top: 120px;
+  padding-bottom: 60px;
+}
+
+.dashboard-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.dashboard-subtitle {
+  color: var(--text-secondary);
+  margin-bottom: 3rem;
+  font-size: 1.1rem;
+}
+
+/* Grid */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+/* ===== CARD ===== */
+.dashboard-card {
+  position: relative;
+  display: block;
+  text-decoration: none;
+
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 18px;
+  padding: 2rem;
+
+  box-shadow: var(--shadow-md);
+
+  transition: all 0.35s ease;
+  overflow: hidden;
+}
+
+/* Gradient glow effect */
+.dashboard-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(59,130,246,0.15),
+    transparent
+  );
+  opacity: 0;
+  transition: 0.4s;
+}
+
+/* Hover */
+.dashboard-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 25px 45px rgba(0,0,0,0.15);
+  border-color: var(--primary-color);
+}
+
+.dashboard-card:hover::before {
+  opacity: 1;
+}
+
+/* Text */
+.dashboard-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+}
+
+.dashboard-card p {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* Hover text color */
+.dashboard-card:hover h3 {
+  color: var(--primary-color);
+}
+
+/* Add More Special Card */
+.add-more {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-light));
+  color: white;
+}
+
+.add-more h3,
+.add-more p {
+  color: white;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .dashboard-title {
+    font-size: 2rem;
+  }
+}
